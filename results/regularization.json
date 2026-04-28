@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "direction": "encoding_regularization",
+      "generator": "regularization_target_rich_qnn",
+      "learner": "encoding_rich_reupload",
+      "train_mse": 0.46547460556030273,
+      "test_mse": 0.5741143226623535,
+      "generalization_gap": 0.10863971710205078,
+      "parameter_count": 36,
+      "epochs": 2
+    }
+  ]
+}

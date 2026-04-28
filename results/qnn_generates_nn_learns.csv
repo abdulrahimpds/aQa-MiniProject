@@ -1,0 +1,2 @@
+direction,generator,learner,train_mse,test_mse,generalization_gap,parameter_count,epochs
+qnn_to_nn,qnn_ry_2q_2l,nn_shallow,0.9185945987701416,1.299830436706543,0.38123583793640137,65,3

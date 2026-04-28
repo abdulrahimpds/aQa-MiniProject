@@ -1,0 +1,14 @@
+{
+  "rows": [
+    {
+      "direction": "nn_to_qnn",
+      "generator": "nn_shallow",
+      "learner": "qnn_ry_2q_2l",
+      "train_mse": 0.32541459798812866,
+      "test_mse": 0.15726518630981445,
+      "generalization_gap": -0.1681494116783142,
+      "parameter_count": 12,
+      "epochs": 2
+    }
+  ]
+}

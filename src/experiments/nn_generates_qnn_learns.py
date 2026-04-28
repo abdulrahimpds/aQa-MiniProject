@@ -14,7 +14,13 @@ from src.utils import save_json, set_seed
 def run(seed: int = 2234, fast: bool = False) -> list[dict]:
     set_seed(seed)
     device = get_torch_device()
-    dataset_config = DatasetConfig(n_train=12 if fast else 180, n_test=6 if fast else 90, input_dim=2, seed=seed)
+    dataset_config = DatasetConfig(
+        n_train=12 if fast else 180,
+        n_val=6 if fast else 45,
+        n_test=6 if fast else 90,
+        input_dim=2,
+        seed=seed,
+    )
     training_config = TrainingConfig(epochs=2 if fast else 160, learning_rate=0.04, batch_size=32, patience=2 if fast else 40)
 
     rows: list[dict] = []

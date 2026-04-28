@@ -13,7 +13,14 @@ from src.utils import save_json, set_seed
 def run(seed: int = 3234, fast: bool = False) -> list[dict]:
     set_seed(seed)
     device = get_torch_device()
-    dataset_config = DatasetConfig(n_train=12 if fast else 120, n_test=8 if fast else 300, input_dim=2, noise_std=0.03, seed=seed)
+    dataset_config = DatasetConfig(
+        n_train=12 if fast else 120,
+        n_val=8 if fast else 120,
+        n_test=8 if fast else 300,
+        input_dim=2,
+        train_noise_std=0.03,
+        seed=seed,
+    )
     training_config = TrainingConfig(epochs=2 if fast else 180, learning_rate=0.04, batch_size=32, patience=2 if fast else 45)
 
     generator_config = QNNConfig(

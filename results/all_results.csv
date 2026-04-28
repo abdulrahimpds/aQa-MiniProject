@@ -1,4 +1,4 @@
-direction,generator,learner,train_mse,test_mse,generalization_gap,parameter_count,epochs
-qnn_to_nn,qnn_ry_2q_2l,nn_shallow,0.9185945987701416,1.299830436706543,0.38123583793640137,65,3
-nn_to_qnn,nn_shallow,qnn_ry_2q_2l,0.32541459798812866,0.15726518630981445,-0.1681494116783142,12,2
-encoding_regularization,regularization_target_rich_qnn,encoding_rich_reupload,0.46547460556030273,0.5741143226623535,0.10863971710205078,36,2
+direction,generator,learner,train_mse,val_mse,test_mse,generalization_gap,parameter_count,epochs
+qnn_to_nn,qnn_ry_2q_2l,nn_shallow,0.9185945987701416,1.299830436706543,0.9648475050926208,0.04625290632247925,65,3
+nn_to_qnn,nn_shallow,qnn_ry_2q_2l,0.32541459798812866,0.15726518630981445,0.19477859139442444,-0.13063600659370422,12,2
+encoding_regularization,regularization_target_rich_qnn,encoding_rich_reupload,0.46547460556030273,0.5678441524505615,0.4761963486671448,0.010721743106842041,36,2

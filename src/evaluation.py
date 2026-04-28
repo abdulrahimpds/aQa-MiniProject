@@ -18,6 +18,7 @@ def result_row(generator: str, learner: str, result: TrainResult, direction: str
         "generator": generator,
         "learner": learner,
         "train_mse": result.train_loss,
+        "val_mse": result.val_loss,
         "test_mse": result.test_loss,
         "generalization_gap": result.generalization_gap,
         "parameter_count": result.parameter_count,
@@ -36,7 +37,9 @@ def save_results_table(rows: list[dict], output_path: str | Path) -> pd.DataFram
 def plot_loss_curves(curves: dict[str, TrainResult], output_path: str | Path, title: str) -> None:
     plt.figure(figsize=(8, 5))
     for label, result in curves.items():
-        plt.plot(result.test_curve, label=f"{label} test")
+        plt.plot(result.train_curve, linestyle="--", alpha=0.6, label=f"{label} train")
+        if result.val_curve:
+            plt.plot(result.val_curve, label=f"{label} validation")
     plt.xlabel("epoch")
     plt.ylabel("MSE")
     plt.yscale("log")

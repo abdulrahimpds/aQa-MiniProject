@@ -5,8 +5,9 @@
       "generator": "qnn_ry_2q_2l",
       "learner": "nn_shallow",
       "train_mse": 0.9185945987701416,
-      "test_mse": 1.299830436706543,
-      "generalization_gap": 0.38123583793640137,
+      "val_mse": 1.299830436706543,
+      "test_mse": 0.9648475050926208,
+      "generalization_gap": 0.04625290632247925,
       "parameter_count": 65,
       "epochs": 3
     }

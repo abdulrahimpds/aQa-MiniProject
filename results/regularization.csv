@@ -1,2 +1,2 @@
-direction,generator,learner,train_mse,test_mse,generalization_gap,parameter_count,epochs
-encoding_regularization,regularization_target_rich_qnn,encoding_rich_reupload,0.46547460556030273,0.5741143226623535,0.10863971710205078,36,2
+direction,generator,learner,train_mse,val_mse,test_mse,generalization_gap,parameter_count,epochs
+encoding_regularization,regularization_target_rich_qnn,encoding_rich_reupload,0.46547460556030273,0.5678441524505615,0.4761963486671448,0.010721743106842041,36,2

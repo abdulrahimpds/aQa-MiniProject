@@ -4,12 +4,34 @@
       "direction": "encoding_regularization",
       "generator": "regularization_target_rich_qnn",
       "learner": "encoding_rich_reupload",
-      "train_mse": 0.46547460556030273,
-      "val_mse": 0.5678441524505615,
-      "test_mse": 0.4761963486671448,
-      "generalization_gap": 0.010721743106842041,
+      "train_mse": 0.056711070239543915,
+      "val_mse": 0.09973488003015518,
+      "test_mse": 0.12410402297973633,
+      "generalization_gap": 0.06739295274019241,
       "parameter_count": 36,
-      "epochs": 2
+      "epochs": 104
+    },
+    {
+      "direction": "encoding_regularization",
+      "generator": "regularization_target_rich_qnn",
+      "learner": "encoding_simple_reupload",
+      "train_mse": 0.032357215881347656,
+      "val_mse": 0.05602777376770973,
+      "test_mse": 0.08012548089027405,
+      "generalization_gap": 0.04776826500892639,
+      "parameter_count": 36,
+      "epochs": 180
+    },
+    {
+      "direction": "encoding_regularization",
+      "generator": "regularization_target_rich_qnn",
+      "learner": "encoding_single_upload",
+      "train_mse": 0.07829701155424118,
+      "val_mse": 0.08862615376710892,
+      "test_mse": 0.10423498600721359,
+      "generalization_gap": 0.025937974452972412,
+      "parameter_count": 36,
+      "epochs": 54
     }
   ]
 }
